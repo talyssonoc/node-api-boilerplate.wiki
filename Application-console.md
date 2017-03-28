@@ -1,0 +1,7 @@
+Similar to [Rails console](http://guides.rubyonrails.org/command_line.html#rails-console) and [Laravel tinker](https://laravel.com/docs/5.4/artisan#introduction), this boilerplate has a [console implementation](https://github.com/talyssonoc/node-api-boilerplate/blob/master/src/interfaces/console/Console.js) as well, that can even be used in production with stuff like [`heroku run`](https://devcenter.heroku.com/articles/using-the-cli).
+
+You can run it with `npm run console`, by default it'll run in development mode, if you want to change the environment mode set a `NODE_ENV` environment variable for the command, like: `NODE_ENV=test npm run console`.
+
+The implementation is pretty simple, it's just an extension of the common Node REPL but more promise-friendly (if the return of a command is a promise, the REPL will wait for it to be resolved/rejected instead of logging the promise instance), and it exposes the [[dependency injection container | Dependency injection container]] as the `container` variable, so you can type `const UserModel = container.resolve('UserModel')` in the REPL and it'll give you the Sequelize `User` model so you can query the database using the ORM directly from the command line.
+
+If you want to expose other variables to the console scope, just pass them to the [`expose` attribute of the console](/talyssonoc/node-api-boilerplate/blob/master/src/interfaces/console/index.js#L7).
