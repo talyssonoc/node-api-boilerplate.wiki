@@ -2,7 +2,7 @@
 
 ## Setup
 
-- Web server port
+- [[Configurations]]
 - Database setup
 - Logging configuration
 
