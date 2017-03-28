@@ -11,7 +11,6 @@
 - [[Folder structure]]
 - [[Patterns recommendations and operations]]
 - [[Dependency injection container]]
-- Interacting with the database
 
 ## Testing
 
