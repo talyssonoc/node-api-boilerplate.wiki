@@ -6,7 +6,7 @@
 - [[Database setup]]
 - [[Logging configuration]]
 
-## Organization
+## Organization and architecture
 
 - [[Folder structure]]
 - [[Patterns recommendations and operations]]
