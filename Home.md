@@ -19,10 +19,10 @@
 
 ## CLI
 
-- Application console
-- Sequelize CLI
+- [[Application console]]
+- [[Sequelize CLI]]
 
 ## Production
 
-- Setup in Heroku
-- Setup in different server
+- [[Setup in Heroku]]
+- [[Setup in different server]]
