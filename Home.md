@@ -14,6 +14,7 @@
 
 ## Testing
 
+- [[The test suite]]
 - Chai plugins
 - Functional tests
 
