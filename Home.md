@@ -3,14 +3,15 @@
 ## Setup
 
 - [[Configurations]]
-- Database setup
-- Logging configuration
+- [[Database setup]]
+- [[Logging configuration]]
 
 ## Organization
 
-- Folder structure
+- [[Folder structure]]
 - Patterns recommendations and operations
 - Dependency injection container
+- Interacting with the database
 
 ## Testing
 
