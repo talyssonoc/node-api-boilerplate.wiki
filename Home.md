@@ -8,6 +8,7 @@
 
 ## Organization and architecture
 
+- [[Paths and require]]
 - [[Folder structure]]
 - [[Patterns recommendations and operations]]
 - [[Dependency injection container]]
