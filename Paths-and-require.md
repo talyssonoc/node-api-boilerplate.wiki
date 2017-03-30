@@ -1,6 +1,6 @@
 You'll notice that in the files from the codebase most of the time we don't use `../` on the `require`s but instead we require files from the application as the root of the project was a Node package, like the way [we require `User` from the domain layer](/talyssonoc/node-api-boilerplate/blob/master/src/app/user/CreateUser.js#L2).
 
-It's important to warn you that __it's not the default behavior of Node's require__, but we change that defining a environment variable called `NODE_PATH` with the path of the root of the project. Doing that we'll define that the root of the project may be used as any other package, making our life easier when it comes to requiring files.
+It's important to warn you that __it's not the default behavior of Node's require__, but we change that defining a environment variable called `NODE_PATH` with the path of the root of the project. Doing that we're defining that the root of the project may be used as any other package, making our life easier when it comes to requiring files, but __it will not prevent you from using normal relative paths when require files__!
 
 This variable should be set on every entry point of execution of your project for it to work properly, that's why we use it in almost all of our npm scripts on [`package.json`](/talyssonoc/node-api-boilerplate/blob/master/package.json#L11-L17) file, we don't do that for the production more (the `start` script) because it's done on the [`cluster.js` file](/talyssonoc/node-api-boilerplate/blob/master/cluster.js#L13) directly.
 
